@@ -24,7 +24,7 @@
    BACKGROUND IMAGE
 ============================================ */
 
-.vr-hero-background {
+/* .vr-hero-background {
   position: absolute;
   inset: 0;
   z-index: -3;
@@ -46,7 +46,21 @@
     opacity: 1;
     transform: scale(1);
   }
+} */
+.vr-hero-background {
+  position: absolute;
+  inset: 0;
+  z-index: -3;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center center;
+
+  animation: vrBackgroundReveal 0.9s ease both;
 }
+
 
 /* ============================================
    BACKGROUND OVERLAY
@@ -402,7 +416,8 @@
   }
 
   .vr-hero-background {
-    background-position: 60% center;
+    /* background-position: 60% center; */
+      object-position: 60% center;
   }
 
   .vr-hero-overlay {
@@ -459,9 +474,12 @@
   /* Mobile image position */
 
   .vr-hero-background {
-    background-size: auto 100%;
+    /* background-size: auto 100%;
     background-position: 70% center;
-    background-repeat: no-repeat;
+    background-repeat: no-repeat; */
+
+
+     object-position: 70% center;
   }
 
   
@@ -566,8 +584,9 @@
 
 @media (max-width: 400px) {
   .vr-hero-background {
-    background-size: auto 100%;
-    background-position: 72% center;
+    /* background-size: auto 100%;
+    background-position: 72% center; */
+     object-position: 72% center;
   }
 
   .vr-hero-container {

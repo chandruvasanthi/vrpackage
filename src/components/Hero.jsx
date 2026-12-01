@@ -54,7 +54,16 @@ const slides = [
 const Hero = () => {
   const [activeSlide, setActiveSlide] = useState(0)
 
-  const currentSlide = slides[activeSlide]
+  const currentSlide = slides[activeSlide];
+
+   useEffect(() => {
+    // Preload only the next slides, without delaying the first image.
+    slides.slice(1).forEach((slide) => {
+      const img = new Image();
+      img.src = slide.image;
+    });
+  }, []);
+
 
   // Automatic slide change
   useEffect(() => {
@@ -69,12 +78,23 @@ const Hero = () => {
     <section className="vr-hero" id="home">
 
       {/* Background image */}
-      <div
+      {/* <div
         className="vr-hero-background"
         key={currentSlide.image}
         style={{
           backgroundImage: `url(${currentSlide.image})`,
         }}
+      /> */}
+
+       {/* Hero image */}
+      <img
+        className="vr-hero-background"
+        src={currentSlide.image}
+        alt=""
+        aria-hidden="true"
+        fetchPriority={activeSlide === 0 ? 'high' : 'auto'}
+        loading="eager"
+        decoding="async"
       />
 
  
