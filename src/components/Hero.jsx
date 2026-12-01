@@ -56,15 +56,6 @@ const Hero = () => {
 
   const currentSlide = slides[activeSlide];
 
-   useEffect(() => {
-    // Preload only the next slides, without delaying the first image.
-    slides.slice(1).forEach((slide) => {
-      const img = new Image();
-      img.src = slide.image;
-    });
-  }, []);
-
-
   // Automatic slide change
   useEffect(() => {
     const interval = setInterval(() => {
@@ -170,9 +161,9 @@ const Hero = () => {
           
       </div>
            <div className="hero-bottom-label">
-         <span className="hero-status-dot" />
-         Corrugated Packaging Solutions
-       </div>
+               <span className="hero-status-dot" />
+               Corrugated Packaging Solutions
+           </div>
       
          
     </section>
