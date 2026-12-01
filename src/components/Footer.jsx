@@ -47,7 +47,7 @@ function Footer() {
             <a href="/#home" className="footer-logo">
               <img
                 
-                src="/images/logo/your-logo.png"
+                src="/images/logo/your-logo.webp"
                 alt="VR Package Logo"
                 className="footer-logo-image"
                 loading="eager"

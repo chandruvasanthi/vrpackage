@@ -38,10 +38,11 @@ function About() {
         <div className="vr-about-visual" data-aos="fade-right">
           <div className="vr-about-image-wrap">
             <img
-              // src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1200&q=85"
-                src='https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=1974&auto=format&fit=crop'
+             // src='https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=1974&auto=format&fit=crop'
+             src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=900&q=75"
               alt="Packaging, storage and logistics operations"
               loading="lazy"
+              decoding="async"
             />
 
             <div className="vr-about-image-overlay" />

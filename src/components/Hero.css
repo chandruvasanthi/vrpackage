@@ -276,17 +276,15 @@
 .vr-hero-slider-controls {
   position: absolute;
   z-index: 4;
-
   left: 50%;
   bottom: 25px;
-
   transform: translateX(-50%);
-
   display: flex;
   align-items: center;
   justify-content: center;
-
   width: max-content;
+  right: auto ;
+  
 }
 
 .vr-hero-indicators {
@@ -708,18 +706,6 @@
 }
 
 
-/* Keep slider indicators centered on every screen */
-.vr-hero-slider-controls {
-  position: absolute !important;
-  left: 50% !important;
-  right: auto !important;
-  width: max-content !important;
-  transform: translateX(-50%) !important;
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
 
 @media (max-width: 600px) {
   .vr-hero-slider-controls {

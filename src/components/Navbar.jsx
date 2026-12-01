@@ -15,7 +15,7 @@ function Navbar() {
       <a href="/#home" className="logo" onClick={closeMenu}>
         <div className="logo-icon">
           <img
-            src="/images/logo/your-logo.png"
+            src="/images/logo/your-logo.webp"
             alt="VR Logo"
             className="logo-image"
             loading="eager"
