@@ -4,7 +4,8 @@ import ScrollToTop from './components/ScrollToTop';
 import BoxLoader from './components/BoxLoader';
 // import WhyChoose from './components/WhyChooseUs';
 
-const Home = lazy(() => import('./pages/Home'))
+import Home from './pages/Home'
+
 const GetQuote = lazy(() => import('./pages/GetQuote'))
 const AllProducts = lazy(() => import('./pages/AllProducts'))
 const ProductDetails = lazy(() => import('./pages/ProductDetails'))
