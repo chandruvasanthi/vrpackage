@@ -128,7 +128,7 @@ function Contact() {
           <form onSubmit={onSubmit} className="contact-form">
             <div className="form-heading">
               <h3>Send an Inquiry</h3>
-              {/* <p>Tell us what your packaging needs are.</p> */}
+              <p>Tell us what your packaging needs are.</p>
             </div>
 
             <div className="input-group">

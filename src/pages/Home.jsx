@@ -40,10 +40,9 @@ function Home() {
       {/* <Gallery /> */}
         <CorrugatedBox3D />
       {/* <WhyChoose /> */}
-     
       <Contact />
       <Faq />
-       <Testimonials />
+      <Testimonials />
       <WhatsApp />
      </main>
 

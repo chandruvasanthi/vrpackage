@@ -33,24 +33,9 @@ function AllProducts() {
 
       <main className="all-products">
 
-        {/* ALL PRODUCTS */}
-        <section className="all-products-main">
-          <div className="all-products-container">
-
-            {/* <div className="all-products-header">
-              <span className="all-products-eyebrow">
-                <span className="all-products-eyebrow-line" />
-                VR PACKAGE
-                <span className="all-products-eyebrow-line" />
-              </span>
-
-              <h1 className="all-products-heading">
-                Exclusive Products{" "}
-                <span>Collection</span>
-              </h1>
-            </div> */}
-
-                  
+ {/* ALL PRODUCTS */}
+ <section className="all-products-main">
+<div className="all-products-container">        
 <div className="products-hero">
   <div className="products-hero-background">
     <div className="products-hero-rings" />
@@ -100,10 +85,6 @@ function AllProducts() {
                       />
 
                       <div className="all-product-image-overlay" />
-
-                      {/* <span className="all-product-number">
-                        {String(index + 1).padStart(2, "0")}
-                      </span> */}
                     </div>
 
                     <div className="all-product-content">
@@ -174,12 +155,7 @@ function AllProducts() {
               your exact business requirements.
             </p>
 
-            {/* <a
-              className="cta-btn"
-              href="https://wa.me/916381506536"
-              target="_blank"
-              rel="noopener noreferrer"
-            > */}
+           
               <Link  to="/get-quote"  className="cta-btn">
                      <span>Request a Quote</span>
 
@@ -188,8 +164,6 @@ function AllProducts() {
               </span>
               </Link>
               
-            {/* </a> */}
-
           </div>
         </section>
 

@@ -38,7 +38,6 @@ function About() {
         <div className="vr-about-visual" data-aos="fade-right">
           <div className="vr-about-image-wrap">
             <img
-             // src='https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=1974&auto=format&fit=crop'
              src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=900&q=75"
               alt="Packaging, storage and logistics operations"
               loading="lazy"
@@ -88,14 +87,12 @@ function About() {
             <span className="vr-about-gradient"> VR Package.</span>
           </h2>
 
-          {/* <p className="vr-about-intro">
+          <p className="vr-about-intro">
             A new venture with a clear vision for
             <strong> better packaging solutions.</strong>
-          </p> */}
+          </p>
 
           <p className="vr-about-description">
-            A new venture with a clear vision for
-            better packaging solutions.
             VR Package is a newly established corrugated
             box manufacturing company focused on delivering
             durable, innovative and premium-quality packaging

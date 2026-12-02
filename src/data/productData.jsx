@@ -240,8 +240,8 @@ applications: [
 
 {
   id: 11,
-  slug:'Corrugated Sheets',
-  title: 'Corrugated Sheets',
+  slug:'Corrugated Sheets and Pads',
+  title: 'Corrugated Sheets and Pads',
   image: "/images/products/Corrugated Sheets.webp",
  description:'Durable corrugated sheets suitable for industrial packaging.',
  fullDescription:

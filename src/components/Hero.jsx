@@ -69,26 +69,14 @@ const Hero = () => {
     <section className="vr-hero" id="home">
 
       {/* Background image */}
-      {/* <div
+      <div
         className="vr-hero-background"
         key={currentSlide.image}
         style={{
           backgroundImage: `url(${currentSlide.image})`,
         }}
-      /> */}
-
-       {/* Hero image */}
-      <img
-        className="vr-hero-background"
-        src={currentSlide.image}
-        alt=""
-        aria-hidden="true"
-        fetchPriority={activeSlide === 0 ? 'high' : 'auto'}
-        loading="eager"
-        decoding="async"
       />
 
- 
       {/* Background overlays */}
       <div className="vr-hero-overlay" />
 

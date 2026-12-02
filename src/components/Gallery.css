@@ -331,8 +331,8 @@
   }
 
   .gallery-grid {
-    grid-template-columns: 1fr;
-    gap: 17px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
   }
 
   .gallery-card,
@@ -369,7 +369,10 @@
   .gallery {
     padding: 60px 16px;
   }
-
+.gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
   .section-title {
     font-size: 29px;
   }

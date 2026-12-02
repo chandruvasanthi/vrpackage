@@ -209,11 +209,9 @@
   .faq-section {
     padding: 85px 8%;
   }
-
   .faq-title {
     font-size: 35px;
   }
-
   .faq-container {
     max-width: 900px;
   }
@@ -225,11 +223,9 @@
   .faq-section {
     padding: 65px 5%;
   }
-
   .faq-title {
      font-size: 30px;
   }
-
   .faq-container {
     max-width: 800px;
   }
@@ -241,42 +237,34 @@
   .faq-section {
     padding: 55px 5%;
   }
-
   .faq-header {
     margin-bottom: 27px;
   }
-
   .faq-title {
     font-size: 30px;
     letter-spacing: -0.5px;
   }
-
   .faq-container {
     gap: 9px;
   }
-
   .faq-question {
     min-height: 59px;
     gap: 12px;
     padding: 14px 15px;
   }
-
   .faq-question-text {
     font-size: 12px;
   }
-
   .faq-icon {
     width: 27px;
     height: 27px;
     font-size: 18px;
   }
-
   .faq-answer {
     padding-right: 49px;
     padding-left: 49px;
     font-size: 11.5px;
   }
-
   .faq-answer-wrapper.show .faq-answer {
     padding: 0 49px 16px;
   }
@@ -288,51 +276,42 @@
   .faq-section {
     padding: 48px 5%;
   }
-
   .faq-header {
     margin-bottom: 23px;
   }
-
   .faq-eyebrow {
     margin-bottom: 10px;
     font-size: 9px;
     letter-spacing: 1.7px;
   }
-
   .faq-title {
  font-size: 30px;
     line-height: 1.4;
   }
-
   .faq-question {
     min-height: 56px;
     gap: 10px;
     padding: 13px 12px;
   }
-
   .faq-question-number {
     font-size: 10px;
   }
-
   .faq-question-text {
     font-size: 11.5px;
     line-height: 1.55;
   }
-
   .faq-icon {
     width: 25px;
     height: 25px;
     border-radius: 7px;
     font-size: 17px;
   }
-
   .faq-answer {
     padding-right: 38px;
     padding-left: 38px;
     font-size: 11px;
     line-height: 1.8;
   }
-
   .faq-answer-wrapper.show .faq-answer {
     padding: 0 38px 15px;
   }
@@ -344,33 +323,27 @@
   .faq-section {
     padding: 42px 4%;
   }
-
   .faq-title {
     font-size: 30px;
   }
-
   .faq-question {
     gap: 8px;
     padding: 12px 10px;
   }
-
   .faq-question-text {
     font-size: 10.5px;
   }
-
   .faq-answer {
     padding-right: 33px;
     padding-left: 33px;
     font-size: 10.5px;
   }
-
   .faq-answer-wrapper.show .faq-answer {
     padding: 0 33px 13px;
   }
 }
 
 /* Respect reduced-motion preferences */
-
 @media (prefers-reduced-motion: reduce) {
   .faq-item,
   .faq-question-text,

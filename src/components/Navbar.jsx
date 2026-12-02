@@ -4,6 +4,8 @@ import { FaBars, FaTimes } from 'react-icons/fa'
 import { HashLink } from 'react-router-hash-link'
 import { Link } from 'react-router-dom'
 import { FaChevronDown } from 'react-icons/fa'
+import { HiOutlineChevronDown } from "react-icons/hi2";
+import { IoArrowForward } from "react-icons/io5";
 
 function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false)
@@ -42,15 +44,9 @@ function Navbar() {
           </HashLink>
         </li>
 
-        <li>
-          <HashLink smooth to="/products" onClick={closeMenu}>
-            Products
-          </HashLink>
-        </li>
-        {/* <li className="nav-dropdown">
-  <HashLink smooth to="/#products" onClick={closeMenu}>
-    Products
-    <span className="dropdown-arrow"> <FaChevronDown className="dropdown-arrow" /></span>
+        <li className="nav-dropdown">
+  <HashLink smooth to="/products" onClick={closeMenu}>
+    Products<span className="dropdown-arrow"> <HiOutlineChevronDown className="dropdown-arrow" /></span>
   </HashLink>
 
   <ul className="dropdown-menu">
@@ -61,65 +57,37 @@ function Navbar() {
     </li>
 
     <li>
-      <Link to="/product/printed-boxes" onClick={closeMenu}>
-        Printed Corrugated Boxes
+      <Link to="/product/Printed Packaging Boxes" onClick={closeMenu}>
+       Printed Packaging Boxes
       </Link>
     </li>
 
     <li>
-      <Link to="/product/custom-cartons" onClick={closeMenu}>
-        Custom Carton Boxes
+      <Link to="/product/Multicolor Die Cut Box" onClick={closeMenu}>
+       Multicolor Die Cut Box
       </Link>
     </li>
 
     <li>
-      <Link to="/product/heavy-duty-boxes" onClick={closeMenu}>
-        Heavy Duty Boxes
+      <Link to="/product/Custom Carton Boxes" onClick={closeMenu}>
+       Custom Carton Boxes
       </Link>
     </li>
 
     <li>
-      <Link to="/product/die-cut-boxes" onClick={closeMenu}>
-        Die-Cut Boxes
+      <Link to="/product/Export Packaging" onClick={closeMenu}>
+       Export Packaging
       </Link>
     </li>
 
     <li>
-      <Link to="/product/export-packaging" onClick={closeMenu}>
-        Export Packaging Boxes
-      </Link>
-    </li>
-
-    <li>
-      <Link to="/product/food-packaging" onClick={closeMenu}>
-        Food Packaging Boxes
-      </Link>
-    </li>
-
-    <li>
-      <Link to="/product/oil-packaging" onClick={closeMenu}>
-        Oil Packaging Boxes
-      </Link>
-    </li>
-
-    <li>
-      <Link to="/product/partition-boxes" onClick={closeMenu}>
-        Partition Boxes
+      <Link to="/products" onClick={closeMenu}>
+       More Products  <IoArrowForward className="menu-link-icon" />
       </Link>
     </li>
   </ul>
-</li> */}
+</li>
 
-        {/* <li>
-          <HashLink smooth to="/#process" onClick={closeMenu}>
-            Process
-          </HashLink>
-        </li>
-         <li>
-          <HashLink smooth to="/#CorrugatedBox3D" onClick={closeMenu}>
-            Why we
-          </HashLink>
-        </li> */}
 
          <li>
           <HashLink smooth to="/blog" onClick={closeMenu}>
@@ -131,12 +99,6 @@ function Navbar() {
             Contact
           </HashLink>
         </li>
-       
-        {/* <li>
-          <HashLink smooth to="/#faq" onClick={closeMenu}>
-            FAQ's
-          </HashLink>
-        </li> */}
 
         <li className="mobile-quote-item">
           <HashLink
