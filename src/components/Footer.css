@@ -119,15 +119,17 @@
 .footer-logo {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
   text-decoration: none;
   flex-shrink: 0;
 }
 
 .footer-logo-image {
-  width: 48px;
-  height: 48px;
+  display: block;
+  width: 100px;
+  height: 75px;
+  max-width: 100%;
   object-fit: contain;
+  object-position: left center;
 }
 
 .footer-logo h2 {
@@ -371,7 +373,11 @@
   font-size: 12px;
   margin: 0;
 }
-
+@media (min-width: 1025px) {
+  .footer-logo-image {
+    width: 100px;
+    height: 75px;
+  }}
 /* =========================================
    TABLET
 ========================================= */
@@ -384,6 +390,10 @@
   .footer-container {
     grid-template-columns: 1.3fr 0.8fr 1fr 1fr;
     gap: 30px;
+  }
+  .footer-logo-image {
+     width: 90px;
+    height: 70px;
   }
   .footer-logo h2 {
     font-size: 20px;
@@ -468,8 +478,10 @@
     margin-bottom: 18px;
   }
   .footer-logo-image {
-    width: 43px;
-    height: 43px;
+    /* width: 43px;
+    height: 43px; */
+    width: 90px;
+    height: 70px;
   }
   .footer-logo h2 {
     font-size: 21px;
@@ -552,8 +564,10 @@
     gap: 7px;
   }
   .footer-logo-image {
-    width: 39px;
-    height: 39px;
+    /* width: 39px;
+    height: 39px; */
+   width: 85px;
+    height: 65px;
   }
   .footer-logo h2 {
     font-size: 19px;
@@ -574,6 +588,9 @@
   .footer-contact p {
     font-size: 12px;
   }
+  .quick-link-list, .footer-contact-text{
+    font-size: 13px;
+  }
   .footer-scroll-top {
     right: 20px;
     bottom: 70px;
@@ -592,8 +609,10 @@
     font-size: 17px;
   }
   .footer-logo-image {
-    width: 35px;
-    height: 35px;
+    /* width: 35px;
+    height: 35px; */
+   width: 75px;
+    height: 60px;
   }
   .footer-box-animation {
     width: 58px;

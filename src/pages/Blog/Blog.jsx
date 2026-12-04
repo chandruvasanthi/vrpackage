@@ -7,6 +7,7 @@ import { blogArticles, blogCategories } from "../../data/BlogData";
 import "./Blog.css";
 import Footer from "../../components/Footer";
 import Navbar from "../../components/Navbar";
+import WhatsApp from "../../components/WhatsApp";
 
 const Blog = () => {
   const [activeCategory, setActiveCategory] = useState("All");
@@ -475,6 +476,7 @@ const Blog = () => {
       </main>
 
       <Footer />
+       <WhatsApp />
     </>
   );
 };

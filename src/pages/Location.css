@@ -102,7 +102,9 @@ color: #f25d29;
   align-items: center;
   gap: 10px;
   padding: 14px 22px;
-  background: #f25d29;
+  /* background: #f25d29; */
+   background: linear-gradient(135deg, #f25d29, #ff9a52);
+  border-color: #ff9a52;
   color: #fff;
   text-decoration: none;
   border-radius: 6px;
@@ -111,7 +113,7 @@ color: #f25d29;
 }
 
 .directions-btn:hover {
-  background: #ff7b45;
+  /* background: #ff7b45; */
   transform: translateY(-3px);
 }
 

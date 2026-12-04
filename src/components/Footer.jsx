@@ -21,9 +21,9 @@ const quickLinks = [
 const products = [
   { name: 'Corrugated Boxes', path: '/product/corrugated-boxes' },
   { name: 'Printed Boxes', path: '/product/Printed Packaging Boxes' },
-  { name: 'Heavy Duty Boxes', path: '/product/Heavy Duty Boxes' },
+  { name: 'Custom Carton Boxes', path: '/product/Custom Carton Boxes' },
   { name: 'Corrugated Rolls', path: '/product/Corrugated Rolls' },
-  { name: 'Corrugated Sheets', path: '/product/Corrugated Sheets' },
+  { name: 'Corrugated Sheets', path: '/product/Corrugated Sheets and Pads' },
 ]
 
 function Footer() {
@@ -54,10 +54,10 @@ function Footer() {
                 decoding="async"
               />
 
-              <h2>
+              {/* <h2>
                 <span className="vr-text">VR</span>{' '}
                 <span className="package-text">PACKAGE</span>
-              </h2>
+              </h2> */}
             </a>
 
             {/* Animated skeleton box */}
@@ -135,7 +135,7 @@ function Footer() {
               className="footer-nav-link"
             >
               <FaChevronRight className="footer-link-arrow" />
-              <span>{item.name}</span>
+              <span className='quick-link-list'>{item.name}</span>
             </HashLink>
           ))}
 
@@ -153,7 +153,7 @@ function Footer() {
               className="footer-nav-link"
             >
               <FaChevronRight className="footer-link-arrow" />
-              <span>{item.name}</span>
+              <span className='product-list'>{item.name}</span>
             </Link>
           ))}
 

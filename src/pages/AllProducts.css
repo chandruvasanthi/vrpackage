@@ -494,8 +494,8 @@
   min-height: 44px;
   padding: 12px 20px;
   color: #ffffff;
-  background: #f25d29;
-  border: 1px solid #f25d29;
+  background: linear-gradient(135deg, #f25d29, #ff9a52);
+  border-color: #ff9a52;
   border-radius: 7px;
   font-family: inherit;
   font-size: 12px;
@@ -512,9 +512,6 @@
 
 .cta-btn:hover {
   transform: translateY(-2px);
-  background: #ff783f;
-  border-color: #ff783f;
-  box-shadow: 0 7px 20px rgba(242, 93, 41, 0.2);
 }
 
 .cta-btn:hover .cta-btn-arrow {

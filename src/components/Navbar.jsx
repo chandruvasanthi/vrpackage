@@ -25,10 +25,10 @@ function Navbar() {
           />
         </div>
 
-        <h2>
+        {/* <h2>
           <span className="vr-text">VR</span>{' '}
           <span className="package-text">PACKAGE</span>
-        </h2>
+        </h2> */}
       </a>
 
       <ul className={menuOpen ? 'nav-links active' : 'nav-links'}>
@@ -63,20 +63,20 @@ function Navbar() {
     </li>
 
     <li>
-      <Link to="/product/Multicolor Die Cut Box" onClick={closeMenu}>
-       Multicolor Die Cut Box
-      </Link>
-    </li>
-
-    <li>
       <Link to="/product/Custom Carton Boxes" onClick={closeMenu}>
-       Custom Carton Boxes
+      Custom Carton Boxes
       </Link>
     </li>
 
     <li>
-      <Link to="/product/Export Packaging" onClick={closeMenu}>
-       Export Packaging
+      <Link to="/product/Corrugated Rolls" onClick={closeMenu}>
+      Corrugated Rolls
+      </Link>
+    </li>
+
+    <li>
+      <Link to="/product/Corrugated Sheets and Pads" onClick={closeMenu}>
+      Corrugated Sheets
       </Link>
     </li>
 

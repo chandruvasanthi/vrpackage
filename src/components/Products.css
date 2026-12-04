@@ -357,9 +357,9 @@
   gap: 18px;
   min-height: 52px;
   padding: 0 26px;
-  border: 1px solid #f25d29;
   border-radius: 10px;
-  background: #f25d29;
+  background: linear-gradient(135deg, #f25d29, #ff9a52);
+  border-color: #ff9a52;
   color: #fff;
   font-size: 14px;
   font-weight: 700;
@@ -380,11 +380,7 @@
 
 .more-btn:hover {
   transform: translateY(-3px);
-  background: #ff8c3c;
-  border-color: #ff8c3c;
-  box-shadow: 0 12px 28px rgba(242, 93, 41, 0.28);
 }
-
 .more-btn:hover .more-btn-arrow {
   transform: translateX(5px);
 }
@@ -393,8 +389,6 @@
   outline: 2px solid #ff8c3c;
   outline-offset: 4px;
 }
-
-
 
 @media (max-width: 1200px) {
   .products {

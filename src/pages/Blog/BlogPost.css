@@ -388,20 +388,16 @@
   background-color:transparent;
 }
 .post-sidebar-card-link{
-    display: inline-flex;
+  display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 12px;
-
   min-height: 46px;
   padding: 10px 18px;
-
-  border: 1px solid #f25d29;
   border-radius: 8px;
-
-  background: #f25d29;
+  background: linear-gradient(135deg, #f25d29, #ff9a52);
+  border-color: #ff9a52;
   color: #ffffff;
-
   font-family: inherit;
   font-size: 0.91rem;
   font-weight: 650;
@@ -414,6 +410,10 @@
     transform 0.3s ease,
     box-shadow 0.3s ease;
 }
+.post-sidebar-card-link:hover{
+   transform: translateY(-3px);
+}
+
 /* SIDEBAR INFORMATION */
 
 .post-sidebar-info {

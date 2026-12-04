@@ -196,14 +196,12 @@
 
 .vr-hero-btn-primary {
   color: #ffffff;
-  background: #f25d29;
-  border: 1px solid #f25d29;
-  box-shadow: 0 5px 20px rgba(242, 93, 41, 0.25);
+  background: linear-gradient(135deg, #f25d29, #ff9a52);
+  border-color: #ff9a52;
 }
 
 .vr-hero-btn-primary:hover {
-  background: #ff8c3c;
-  border-color: #ff8c3c;
+  box-shadow: 0 5px 20px rgba(242, 93, 41, 0.25);
   transform: translateY(-2px);
 }
 

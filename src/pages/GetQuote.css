@@ -506,7 +506,8 @@
   border: 0;
   border-radius: 7px;
   color: #fff;
-  background: #f25d29;
+  background: linear-gradient(135deg, #f25d29, #ff9a52);
+  border-color: #ff9a52;
   font-size: 12px;
   font-weight: 700;
   cursor: pointer;
@@ -518,8 +519,6 @@
 }
 
 .quote-submit-button:hover {
-  background: #ff783f;
-  box-shadow: 0 7px 25px rgba(242, 93, 41, 0.2);
   transform: translateY(-2px);
 }
 

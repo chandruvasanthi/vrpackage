@@ -13,6 +13,7 @@ import {
 import { blogArticles } from "../../data/BlogData";
 import Footer from "../../components/Footer";
 import Navbar from "../../components/Navbar";
+import WhatsApp from "../../components/WhatsApp";
 
 const BlogPost = () => {
   const { slug } = useParams();
@@ -184,6 +185,7 @@ const BlogPost = () => {
     </main>
    
     <Footer/>
+     <WhatsApp />
     </>
   );
 };
