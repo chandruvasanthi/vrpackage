@@ -196,7 +196,9 @@
 .mobile-quote-item {
   display: none;
 }
-
+.mobile-quote-link{
+    background: linear-gradient(135deg, #f25d29, #ff9a52);
+}
 .nav-overlay {
   display: none;
 }
@@ -321,7 +323,8 @@
     padding: 15px 17px;
     border: 1px solid #f25d29;
     border-radius: 8px;
-    background: #f25d29;
+    /* background: #f25d29; */
+     background: linear-gradient(135deg, #f25d29, #ff9a52);
     color: #ffffff;
     font-weight: 650;
   }

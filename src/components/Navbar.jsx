@@ -14,7 +14,7 @@ function Navbar() {
 
   return (
     <nav className="navbar">
-      <a href="/#home" className="logo" onClick={closeMenu}>
+      <HashLink smooth to="/#home" className="logo" onClick={closeMenu}>
         <div className="logo-icon">
           <img
             src="/images/logo/your-logo.webp"
@@ -29,7 +29,7 @@ function Navbar() {
           <span className="vr-text">VR</span>{' '}
           <span className="package-text">PACKAGE</span>
         </h2> */}
-      </a>
+     </HashLink>
 
       <ul className={menuOpen ? 'nav-links active' : 'nav-links'}>
         <li>

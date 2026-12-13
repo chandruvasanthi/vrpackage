@@ -70,10 +70,10 @@ function Products() {
 
         <div className="gallery-btn-container">
           <Link to="/products" className="products-more-link">
-            <button className="more-btn" type="button">
+            <span className="more-btn">
               View All Products
               <span className="more-btn-arrow">→</span>
-            </button>
+             </span>
           </Link>
         </div>
 

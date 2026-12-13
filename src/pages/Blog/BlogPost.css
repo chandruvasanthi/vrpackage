@@ -384,10 +384,8 @@
 .post-sidebar-card > a:hover {
   background: var(--post-orange-light);
 }
-#psgaqbtn{
-  background-color:transparent;
-}
-.post-sidebar-card-link{
+
+.post-sidebar-card .post-sidebar-card-link{
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -410,7 +408,7 @@
     transform 0.3s ease,
     box-shadow 0.3s ease;
 }
-.post-sidebar-card-link:hover{
+.post-sidebar-card .post-sidebar-card-link:hover{
    transform: translateY(-3px);
 }
 

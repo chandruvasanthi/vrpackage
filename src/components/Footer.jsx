@@ -102,18 +102,25 @@ function Footer() {
           {/* Social links */}
           <div className="footer-socials">
 
-            <a href="#" aria-label="Instagram">
+            <a
+              href="https://www.instagram.com/vrpackage/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Follow VR Package on Instagram"
+            >
               <FaInstagram />
             </a>
 
             <a
-              href="https://wa.me/916381506536"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="WhatsApp"
-            >
-              <FaWhatsapp />
-            </a>
+             href={`https://wa.me/916381506536?text=${encodeURIComponent(
+              "Hello VR Package! I would like to know more about your corrugated boxes, pricing and order details."
+             )}`}
+             target="_blank"
+             rel="noopener noreferrer"
+             aria-label="Send enquiry through WhatsApp"
+             >
+               <FaWhatsapp />
+             </a>
 
             <Link to="/location" aria-label="View factory location">
               <FaMapMarkerAlt />
